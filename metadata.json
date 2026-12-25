@@ -1,0 +1,6 @@
+{
+  "name": "BazaarPk",
+  "description": "Pakistan's trusted marketplace for products, services, and live auctions — launching first in Lahore with moderated real-time chat, escrow-ready order protection, seller wallets, and role-based administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
